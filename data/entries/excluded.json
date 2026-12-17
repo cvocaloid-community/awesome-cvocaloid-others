@@ -1,4 +1,53 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 7209439,
+      "full_name": "bitly/oauth2_proxy",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 93448989,
+      "full_name": "jasonw4331/Other-Plugins",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 23550423,
+      "full_name": "Jays2Kings/DS4Windows",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 11791030,
+      "full_name": "karan/Projects-Solutions",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 520807374,
+      "full_name": "luoyily/MoeTTS",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 943665486,
+      "full_name": "other-blowsnow/n8n-i18n-chinese",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 66164018,
+      "full_name": "shellphish/afl-other-arch",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 23948801,
+      "full_name": "snowdream/awesome-android",
+      "reason": "archived",
+      "at": "2026-12-17"
+    }
+  ]
 }

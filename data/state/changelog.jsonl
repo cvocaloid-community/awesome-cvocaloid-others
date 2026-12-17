@@ -1,1 +1,10 @@
 {"at":"2026-12-17T11:03:08Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"luoyily/MoeTTS","id":520807374,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"other-blowsnow/n8n-i18n-chinese","id":943665486,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"Jays2Kings/DS4Windows","id":23550423,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"snowdream/awesome-android","id":23948801,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"shellphish/afl-other-arch","id":66164018,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"jasonw4331/Other-Plugins","id":93448989,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"bitly/oauth2_proxy","id":7209439,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"exclude","repo":"karan/Projects-Solutions","id":11791030,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:16:35Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":8,"updated":0,"water":"2026-12-17"}
