@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": 104337773,
+      "full_name": "1c7/chinese-independent-developer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 7209439,
       "full_name": "bitly/oauth2_proxy",
       "reason": "archived",
@@ -44,9 +50,21 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1423486389,
+      "full_name": "sit-in/awesome-grokbot-playbooks",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 23948801,
       "full_name": "snowdream/awesome-android",
       "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 789432561,
+      "full_name": "YSGStudyHards/Awesome-Tools",
+      "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     }
   ]
