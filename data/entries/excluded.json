@@ -14,6 +14,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 75402926,
+      "full_name": "devbisme/kicad-3rd-party-tools",
+      "reason": "archived",
+      "at": "2026-12-18"
+    },
+    {
       "id": 93448989,
       "full_name": "jasonw4331/Other-Plugins",
       "reason": "archived",
@@ -64,6 +70,12 @@
     {
       "id": 58469357,
       "full_name": "thuquant/awesome-quant",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 107066030,
+      "full_name": "wabg/awesome-react-native",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-18"
     },
