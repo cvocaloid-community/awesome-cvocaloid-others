@@ -2,6 +2,39 @@
   "version": 1,
   "entries": [
     {
+      "id": 1026976908,
+      "full_name": "SheepLiu712/Agent-LuoTianyi",
+      "desc": "虚拟歌手洛天依（Luo Tianyi）智能对话Agent。",
+      "stars": 106,
+      "language": "Python",
+      "pushed_at": "2026-12-19T15:58:25Z",
+      "archived": false,
+      "fork": false,
+      "score": 177,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "tts-ai",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "issue": null
+    },
+    {
       "id": 1450150436,
       "full_name": "cvocaloid-community/awesome-luotianyi",
       "desc": "洛天依开源生态索引 · A curated index of open-source repositories related to Luo Tianyi (洛天依)",
