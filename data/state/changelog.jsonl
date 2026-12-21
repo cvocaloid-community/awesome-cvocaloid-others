@@ -65,3 +65,6 @@
 {"at":"2026-12-21T10:50:54Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
 {"at":"2026-12-21T14:03:30Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-21"}
 {"at":"2026-12-21T20:19:31Z","action":"radar-scan","scanned":10,"queued":0,"excluded":0,"skipped":10,"watermark":"2026-12-21"}
+{"at":"2026-12-21T23:59:25Z","action":"exclude","repo":"pcrbot/HoshinoBot-plugins-index","id":312470066,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T23:59:32Z","action":"exclude","repo":"nixgnot/WOTR-CONTENTS-MODS-CN","id":597955944,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T23:59:33Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
