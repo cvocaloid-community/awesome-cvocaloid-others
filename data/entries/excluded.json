@@ -14,6 +14,18 @@
       "at": "2026-12-19"
     },
     {
+      "id": 741679293,
+      "full_name": "andrew/ultimate-awesome",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
+      "id": 1507953736,
+      "full_name": "bbbybus2/Terrain-Renderer",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 7209439,
       "full_name": "bitly/oauth2_proxy",
       "reason": "archived",
@@ -48,6 +60,12 @@
       "full_name": "healtright/wajtu",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1335762615,
+      "full_name": "Herdeny/awesome-dsh-plugins-2026",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     },
     {
       "id": 1502946163,
@@ -128,6 +146,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1507952192,
+      "full_name": "Ricardo-shuo-liu/shangCgaoZ",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 66164018,
       "full_name": "shellphish/afl-other-arch",
       "reason": "archived",
@@ -152,10 +176,22 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1507979626,
+      "full_name": "TnTvT/NineGrid-Studio",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1502913359,
       "full_name": "vectorcrisp9/llmi",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1283069408,
+      "full_name": "w3c0929/myscoop",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     },
     {
       "id": 107066030,
@@ -192,6 +228,18 @@
       "full_name": "YSGStudyHards/Awesome-Tools",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1344363123,
+      "full_name": "yzfly/awesome-dsh-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
+      "id": 1375473949,
+      "full_name": "yzfly/awesome-jev-zh",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     }
   ]
 }
