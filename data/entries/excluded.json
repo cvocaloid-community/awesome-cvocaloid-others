@@ -200,6 +200,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1333152408,
+      "full_name": "whyihaveyou/dsh-suite",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1502913369,
       "full_name": "willow5248/eblim",
       "reason": "empty",
