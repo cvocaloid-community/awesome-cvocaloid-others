@@ -88,3 +88,4 @@
 {"at":"2026-12-23T03:26:10Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":8,"watermark":"2026-12-23"}
 {"at":"2026-12-23T04:34:23Z","action":"exclude","repo":"whyihaveyou/dsh-suite","id":1333152408,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-23T04:34:24Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T11:37:31Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-23"}
