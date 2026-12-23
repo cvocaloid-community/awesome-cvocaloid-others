@@ -92,3 +92,4 @@
 {"at":"2026-12-23T13:00:25Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T19:06:48Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":19,"watermark":"2026-12-23"}
 {"at":"2026-12-23T22:30:40Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T23:45:27Z","action":"radar-scan","scanned":25,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-23"}
