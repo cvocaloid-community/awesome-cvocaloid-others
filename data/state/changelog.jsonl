@@ -99,3 +99,4 @@
 {"at":"2026-12-24T13:08:23Z","action":"exclude","repo":"lighttpd/lighttpd2","id":1767422,"reason":"archived","actor":"automation"}
 {"at":"2026-12-24T13:08:23Z","action":"exclude","repo":"marionettejs/backbone.babysitter","id":6772137,"reason":"archived","actor":"automation"}
 {"at":"2026-12-24T13:08:23Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":3,"updated":0,"water":"2026-12-24"}
+{"at":"2026-12-24T14:54:54Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":21,"watermark":"2026-12-24"}
