@@ -38,6 +38,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 709856847,
+      "full_name": "cxyfreedom/website-hot-hub",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 1502889249,
       "full_name": "darkmap4/nmco",
       "reason": "empty",
@@ -92,10 +98,22 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1767422,
+      "full_name": "lighttpd/lighttpd2",
+      "reason": "archived",
+      "at": "2026-12-24"
+    },
+    {
       "id": 520807374,
       "full_name": "luoyily/MoeTTS",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 6772137,
+      "full_name": "marionettejs/backbone.babysitter",
+      "reason": "archived",
+      "at": "2026-12-24"
     },
     {
       "id": 381217913,
