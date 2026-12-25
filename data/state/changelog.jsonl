@@ -108,3 +108,4 @@
 {"at":"2026-12-25T12:58:20Z","action":"exclude","repo":"ai919/Awesome-ChatGPT","id":653619843,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-25T12:58:21Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T16:40:13Z","action":"radar-scan","scanned":12,"queued":0,"excluded":0,"skipped":12,"watermark":"2026-12-25"}
+{"at":"2026-12-25T21:59:14Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-25"}
