@@ -26,6 +26,12 @@
       "at": "2026-12-23"
     },
     {
+      "id": 1397392169,
+      "full_name": "bayshier/open-source-games-zh",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
+    },
+    {
       "id": 1507953736,
       "full_name": "bbbybus2/Terrain-Renderer",
       "reason": "empty repository",
