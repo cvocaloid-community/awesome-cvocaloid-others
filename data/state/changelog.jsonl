@@ -131,3 +131,4 @@
 {"at":"2026-12-28T15:26:22Z","action":"exclude","repo":"bayshier/open-source-games-zh","id":1397392169,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-28T15:26:29Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T20:53:10Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
+{"at":"2026-12-29T01:26:39Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
