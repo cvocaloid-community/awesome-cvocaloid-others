@@ -132,7 +132,7 @@
 {"at":"2026-12-28T15:26:29Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":1,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T20:53:10Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:26:39Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
-{"at":"2026-12-29T02:22:24Z","action":"exclude","repo":"ShuaixinHuang/awesome-robotics","id":1366351614,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
-{"at":"2026-12-29T02:22:25Z","action":"exclude","repo":"xiaolizhezhiyu/battlefield_NMU","id":1515893586,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-29T02:22:25Z","action":"exclude","repo":"SunVictor23/LumaFilm","id":1515932428,"reason":"empty repository","actor":"automation"}
-{"at":"2026-12-29T02:22:25Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":3,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T02:23:12Z","action":"exclude","repo":"ShuaixinHuang/awesome-robotics","id":1366351614,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-29T02:23:12Z","action":"exclude","repo":"xiaolizhezhiyu/battlefield_NMU","id":1515893586,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:23:12Z","action":"exclude","repo":"SunVictor23/LumaFilm","id":1515932428,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:23:12Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":3,"updated":0,"water":"2026-12-29"}
